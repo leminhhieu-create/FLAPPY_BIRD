@@ -62,7 +62,7 @@ public:
     Pipe(int startX) {
         x = startX;
         width = 30;
-        gapHeight = 180;
+        gapHeight = 120;
         gapY = rand() % 200 + 100;
         passed = false;
     }
@@ -275,8 +275,8 @@ public:
                 return;
             }
 
-            if(score <= 1) { delay(30); }
-            else if(score <= 2) { delay(25); f = 600; }
+            if(score <= 2) { delay(30); }
+            else if(score <= 5) { delay(25); f = 600; }
             else { delay(20); f = 700; }
  
             if (kbhit()) {
@@ -301,5 +301,4 @@ int main() {
     closegraph();
     return 0;
 }
-
 
